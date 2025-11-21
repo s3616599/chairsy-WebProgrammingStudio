@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Admin — Chairsy</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="header container" role="banner">
+    <div class="brand"><a href="index.html" style="color:inherit">Chairsy</a></div>
+    <nav class="nav" role="navigation" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="products.html">Chairs</a>
+      <a href="blog.html">Blog</a>
+      <a href="forum.html">Forum</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="sitemap.html">Sitemap</a>
+      <a href="cart.html" class="cta">Cart</a>
+      <a href="login.html">Login</a>
+    </nav>
+  </header>
+
+  <main class="main container" id="main">
+
+    <h1>Admin panel (static)</h1>
+
+    <div class="card">
+      <h3>Users</h3>
+      <p class="small">Lock / unlock user accounts (UI only)</p>
+      <table class="table">
+        <thead><tr><th>Username</th><th>Email</th><th>Role</th><th>Locked</th><th>Actions</th></tr></thead>
+        <tbody>
+          <tr><td>alex</td><td>alex@example.com</td><td>user</td><td>No</td><td><button class="button secondary">Lock</button></td></tr>
+          <tr><td>linh</td><td>linh@example.com</td><td>user</td><td>Yes</td><td><button class="button">Unlock</button></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="card" style="margin-top:12px;">
+      <h3>Archive</h3>
+      <p class="small">Archive threads and posts (static UI)</p>
+    </div>
+
+    <footer class="footer">
+      <p>© 2025 Chairsy</p>
+    </footer>
+  </main>
+</body>
+</html>

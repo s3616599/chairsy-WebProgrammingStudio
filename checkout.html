@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Checkout — Chairsy</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="header container" role="banner">
+    <div class="brand"><a href="index.html" style="color:inherit">Chairsy</a></div>
+    <nav class="nav" role="navigation" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="products.html">Chairs</a>
+      <a href="blog.html">Blog</a>
+      <a href="forum.html">Forum</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="sitemap.html">Sitemap</a>
+      <a href="cart.html" class="cta">Cart</a>
+      <a href="login.html">Login</a>
+    </nav>
+  </header>
+
+  <main class="main container" id="main">
+
+    <div class="breadcrumb"><a href="cart.html">Cart</a> › Checkout</div>
+    <h1>Checkout</h1>
+
+    <div style="display:grid; grid-template-columns: 1fr 360px; gap:18px;">
+      <section>
+        <div class="form">
+          <h3>Delivery Information</h3>
+          <label for="name">Full name</label>
+          <input id="name" class="input">
+
+          <label for="address">Address</label>
+          <input id="address" class="input">
+
+          <label for="phone">Phone</label>
+          <input id="phone" class="input">
+        </div>
+
+        <div class="form" style="margin-top:12px;">
+          <h3>Payment</h3>
+          <label for="card">Card number</label>
+          <input id="card" class="input" placeholder="1234 5678 9012 3456">
+
+          <label for="exp">Expiry</label>
+          <input id="exp" class="input" placeholder="MM/YY">
+
+          <label for="cvc">CVC</label>
+          <input id="cvc" class="input" placeholder="123">
+
+          <button class="button" style="margin-top:10px;" onclick="window.location='order-confirmation.html'">Submit</button>
+        </div>
+      </section>
+
+      <aside>
+        <div class="card">
+          <h4>Order summary</h4>
+          <div class="small">1 × Alder Dining Chair</div>
+          <div style="display:flex; justify-content:space-between; margin-top:8px; font-weight:700;">
+            <div>Total</div><div>$129.00</div>
+          </div>
+          <div style="margin-top:10px;"><a class="button" href="cart.html">Edit cart</a></div>
+        </div>
+
+        <div class="card" style="margin-top:12px;">
+          <h4>Privacy & Security</h4>
+          <p class="small">This is a simulated checkout for course demonstration — no real payment is processed.</p>
+        </div>
+      </aside>
+    </div>
+
+    <footer class="footer">
+      <p>© 2025 Chairsy</p>
+    </footer>
+  </main>
+</body>
+</html>

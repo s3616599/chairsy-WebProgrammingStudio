@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Chairs — Chairsy</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="header container" role="banner">
+    <div class="brand"><a href="index.html" style="color:inherit">Chairsy</a></div>
+    <nav class="nav" role="navigation" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="products.html">Chairs</a>
+      <a href="blog.html">Blog</a>
+      <a href="forum.html">Forum</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="sitemap.html">Sitemap</a>
+      <a href="cart.html" class="cta">Cart</a>
+      <a href="login.html">Login</a>
+    </nav>
+  </header>
+
+  <main class="main container" id="main">
+
+    <div class="breadcrumb"><a href="index.html">Home</a> › Chairs</div>
+    <div style="display:grid; grid-template-columns: 260px 1fr; gap:18px;">
+      <aside class="filters" aria-label="Filters">
+        <h3>Filters</h3>
+        <form class="form" aria-label="Product filters">
+          <label for="category">Category</label>
+          <select id="category" class="input">
+            <option>All</option>
+            <option>Dining</option>
+            <option>Office</option>
+            <option>Lounge</option>
+            <option>Bar</option>
+            <option>Accent</option>
+          </select>
+
+          <label for="price">Price range (VND)</label>
+          <select id="price" class="input">
+            <option>All</option><option>Under 1 million</option><option>1 million - 3 million</option><option>Above 3 million</option>
+          </select>
+
+          <label for="sort">Sort by</label>
+          <select id="sort" class="input">
+            <option>Relevance</option><option>Price: Low to High</option><option>Price: High to Low</option><option>Newest</option>
+          </select>
+
+          <button class="button" type="submit" style="margin-top:10px">Apply</button>
+        </form>
+      </aside>
+
+      <section aria-labelledby="product-list">
+        <h2 id="product-list">Chair Catalog</h2>
+
+        <div class="controls" style="justify-content:space-between; margin-bottom:12px;">
+          <div class="small">Showing <strong>6</strong> products</div>
+          <div>
+            <label class="small" for="search">Search</label>
+            <input id="search" class="input" placeholder="Search chairs">
+          </div>
+        </div>
+
+        <div class="grid" aria-live="polite">
+          <!-- 6 static chair product cards -->
+          <article class="card">
+            <img src="assets/images/alder-dining.jpg" alt="Alder Dining Chair">
+            <h3>Alder Dining Chair</h3>
+            <div class="small">Curved back • Walnut finish</div>
+            <div class="price">VND 1,299,000</div>
+            <div style="display:flex; gap:8px;">
+              <a class="button" href="product1.html">View</a>
+              <a class="button secondary" href="cart.html">Quick Add</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="assets/images/marlow-office.jpg" alt="Marlow Office Chair">
+            <h3>Marlow Office Chair</h3>
+            <div class="small">Ergonomic • Adjustable</div>
+            <div class="price">VND 1,999,000</div>
+            <div style="display:flex; gap:8px;">
+              <a class="button" href="product2.html">View</a>
+              <a class="button secondary" href="cart.html">Quick Add</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="assets/images/eames-lounge.jpg" alt="Eames-style Lounge Chair">
+            <h3>Eames-style Lounge Chair</h3>
+            <div class="small">Mid-century modern • Padded</div>
+            <div class="price">VND 3,499,000</div>
+            <div style="display:flex; gap:8px;">
+              <a class="button" href="product3.html">View</a>
+              <a class="button secondary" href="cart.html">Quick Add</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="assets/images/cedar-rocking.jpg" alt="Cedar Rocking Chair">
+            <h3>Cedar Rocking Chair</h3>
+            <div class="small">Outdoor-friendly • Solid cedar</div>
+            <div class="price">VND 1,599,000</div>
+            <div style="display:flex; gap:8px;">
+              <a class="button" href="product4.html">View</a>
+              <a class="button secondary" href="cart.html">Quick Add</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="assets/images/atlas-bar.jpg" alt="Atlas Bar Stool">
+            <h3>Atlas Bar Stool</h3>
+            <div class="small">Counter & bar heights • Metal base</div>
+            <div class="price">VND 899,000</div>
+            <div style="display:flex; gap:8px;">
+              <a class="button" href="product5.html">View</a>
+              <a class="button secondary" href="cart.html">Quick Add</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="assets/images/japandi-accent.jpg" alt="Japandi Accent Chair">
+            <h3>Japandi Accent Chair</h3>
+            <div class="small">Soft upholstery • Accent design</div>
+            <div class="price">VND 2,199,000</div>
+            <div style="display:flex; gap:8px;">
+              <a class="button" href="product6.html">View</a>
+              <a class="button secondary" href="cart.html">Quick Add</a>
+            </div>
+          </article>
+        </div>
+      </section>
+    </div>
+
+    <footer class="footer">
+      <p>© 2025 Chairsy</p>
+    </footer>
+  </main>
+</body>
+</html>

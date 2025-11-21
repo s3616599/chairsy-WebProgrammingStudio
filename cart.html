@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Cart — Chairsy</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="header container" role="banner">
+    <div class="brand"><a href="index.html" style="color:inherit">Chairsy</a></div>
+    <nav class="nav" role="navigation" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="products.html">Chairs</a>
+      <a href="blog.html">Blog</a>
+      <a href="forum.html">Forum</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="sitemap.html">Sitemap</a>
+      <a href="cart.html" class="cta">Cart</a>
+      <a href="login.html">Login</a>
+    </nav>
+  </header>
+
+  <main class="main container" id="main">
+
+    <div class="breadcrumb"><a href="index.html">Home</a> › Cart</div>
+    <h1>Shopping Cart</h1>
+
+    <table class="table" role="table" aria-label="Shopping cart">
+      <thead>
+        <tr><th>Item</th><th>Details</th><th>Qty</th><th>Price</th><th>Subtotal</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td style="width:120px;"><img src="assets/images/alder-dining.jpg" alt="Alder Dining Chair" style="width:100px; height:80px; object-fit:cover; border-radius:6px;"></td>
+          <td>
+            <strong>Alder Dining Chair</strong><div class="small">Walnut • Charcoal cushion</div>
+          </td>
+          <td>
+            <input class="input" style="width:80px" type="number" value="1" min="1" aria-label="Quantity">
+          </td>
+          <td>$129.00</td>
+          <td>$129.00</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div style="display:flex; justify-content:flex-end; margin-top:12px;">
+      <div class="form" style="width:360px;">
+        <div style="display:flex; justify-content:space-between; margin-bottom:8px;">
+          <div class="small">Subtotal</div><div class="small">$129.00</div>
+        </div>
+        <div style="display:flex; justify-content:space-between; margin-bottom:12px;">
+          <div class="small">Shipping</div><div class="small">Free</div>
+        </div>
+        <div style="display:flex; justify-content:space-between; font-weight:700; margin-bottom:12px;">
+          <div>Total</div><div>$129.00</div>
+        </div>
+        <a class="button" href="checkout.html">Proceed to Checkout</a>
+      </div>
+    </div>
+
+    <footer class="footer">
+      <p>© 2025 Chairsy</p>
+    </footer>
+  </main>
+</body>
+</html>
